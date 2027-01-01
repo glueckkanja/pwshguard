@@ -5,5 +5,5 @@
     # Runs the analysis (action and local use).
     PSScriptAnalyzer = '1.25.0'
     # Runs the tests under tests/ (CI only).
-    Pester           = '6.2.0'
+    Pester           = '6.3.0'
 }
